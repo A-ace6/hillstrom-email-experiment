@@ -1,0 +1,10 @@
+treatment,reference,outcome,per_1000,low,high,interval,p_raw,p_holm
+Mens E-Mail,No E-Mail,conversion,6.80500652,4.757913674,8.910880975,familywise_95,1.523223501e-13,3.046447001e-13
+Mens E-Mail,No E-Mail,visit,76.58956365,69.95330808,83.22674127,pointwise_95,5.685165483e-112,
+Mens E-Mail,No E-Mail,spend,769.8271559,493.3780542,1056.104228,pointwise_95,,
+Womens E-Mail,No E-Mail,conversion,3.111057511,1.269221993,4.985507262,familywise_95,0.0001571051291,0.0001571051291
+Womens E-Mail,No E-Mail,visit,45.23310659,38.89409536,51.57434296,pointwise_95,3.182403159e-44,
+Womens E-Mail,No E-Mail,spend,424.4122159,174.2779972,679.8341028,pointwise_95,,
+Mens E-Mail,Womens E-Mail,conversion,3.693949009,1.746284814,5.662614423,pointwise_95,0.0002051537747,
+Mens E-Mail,Womens E-Mail,visit,31.35645706,24.28412581,38.42765871,pointwise_95,3.802165221e-18,
+Mens E-Mail,Womens E-Mail,spend,345.41494,35.38555897,657.8009045,pointwise_95,,

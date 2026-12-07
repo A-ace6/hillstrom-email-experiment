@@ -1,0 +1,9 @@
+{
+  "customers": 64000,
+  "missing_cells": 0,
+  "sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "equal_allocation_chi2_p": 0.9036929575604196,
+  "max_abs_smd": 0.016359543173779502,
+  "bootstrap_draws": 20000,
+  "seed": 2026
+}
